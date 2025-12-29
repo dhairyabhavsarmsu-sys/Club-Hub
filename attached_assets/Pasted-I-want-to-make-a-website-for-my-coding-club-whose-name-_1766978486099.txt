@@ -1,0 +1,77 @@
+I want to make a website for my coding club whose name would be code vimarsh and its logo would be of orange and white colour
+there should be 6 sections 
+1 home
+  this webpage should open default when website is opened 
+  it should have code vimarsh logo
+  it should include history of code vimarsh and its formation
+                    about us and what we do
+		    contact us-email id
+		    follow us=Instagram facebook linkedin 
+2 recruitment
+  when clicked a web page should be opened asking for prn number to be filled in and also year 
+  ( prn should already be filled with this no=1234567890 and year should be selected 1st year )
+	keep the details changeable but if someone changes it redirect them to a page showing student does not exist and that to try default details
+	if someone does not change details and presses enter button then redirect them to a page showing 
+
+		Love DSA, coding, contests, and hackathons?
+🎨 Interested in design, creativity, and tech events?
+🤝 Want to grow leadership, communication, and teamwork skills?
+
+✨ CODE VIMARSH is a student-driven coding club where learning happens by doing.
+We work on DSA & problem-solving, organize hackathons, coding tests, treasure hunts, workshops, and build real tech experiences together.
+
+🚀 As a core team member, you’ll gain hands-on experience in event management, designing, coordination, and even contribute to our official website.
+
+🔥 Ready to grow, collaborate, and stand out?
+Join CODE VIMARSH today! fill which part of the team you want to be 
+then there should be shown a dropdown menu with three options design,web and management 
+if someone selects design or management then redirect them to a page showing not available and to try web as an option as it is vacant 
+if someone selects web and presses enter then redirect them to a page showing below
+		Hi RANDOM STUDENT,
+
+Greetings from Code Vimarsh.
+
+As part of the Web Team onboarding process, you are required to complete the following task:
+
+Task Description: Design and build the website of Code Vimarsh that reflects the club’s identity. The website should include sections such as Home (About Us), Upcoming Events, and Meet the Team. You are free to use any tech stack of your choice.
+
+Submission form : https://forms.gle/m1rJ187MGDusvWCJ7(show this as proper link which can be opened)
+
+Submission Requirements:
+
+ Public GitHub repository link (mandatory)
+
+Live deployed link (optional but recommended)
+
+Demo Video 
+
+( You can submit either Deployed link or Demo Video link via google drive )
+
+*Note : You are permitted to use AI tools; however, you must be capable of modifying your website during the personal assessment round.
+
+Deadline: Monday, 29 December 2025
+
+Selection will be based entirely on the evaluation of this task. If you have any doubts or queries regarding the task, feel free to contact the Code Vimarsh Team.
+
+Regards, Code Vimarsh – Web Team
+3 dsa learning resources 
+  when clicked user should be redirected to a website.make that website just like courseera but having courses of only related to tech and it has also free youtbe playlists and  skip yhe the login part and redirect user directly to main home page of this website
+
+4 events
+ in this dropdown menu having options live ,finished,upcoming
+when selected live redirect to a webpage showing dashboards having venue time date guest and other details.make the background red showing live
+when selected upcoming redirect to a webpage showing dashboards having venue time date guest and other details.make the background green showing upcoming
+
+when selected live redirect to a webpage showing dashboards having venue time date guest and other details.make the background grey showing finished
+
+5 news
+  when this is selected redirect user to a website just like ordinary news websites but everything should be about computer science and tecjnology and related
+6 meet team
+  first show prwsident shivam parmar and its photo animated cartoon and then vice president Vyom shah and its photo animated catoon   then if scroll down it should be shown core team members with name section blank and animated cartoon image show 6 such of it.
+   if further scroll down then only random names list with members of team show 15 such names 
+
+make me a prompt fo this whole website kepp the website elegant and modern and it should look professional.keep the theme yellow and vlack background
+  
+
+
+
