@@ -6,9 +6,7 @@ import { cn } from "@/lib/utils";
 import { Calendar, Clock, MapPin, User } from "lucide-react";
 
 export default function Events() {
-  // Use manual location check since I need to handle the dropdown redirect logic
-  // But the prompt asked for separate "dashboards" per status with different background colors.
-  // I will use a single component that adapts based on the route param.
+  const [location, setLocation] = useLocation();
   const [match, params] = useRoute("/events/:status");
   const status = params?.status || "live";
   
@@ -89,20 +87,20 @@ export default function Events() {
         <Button 
           variant={status === 'live' ? 'default' : 'outline'}
           className={status === 'live' ? 'bg-red-600 hover:bg-red-700' : ''}
-          onClick={() => window.location.href = '/events/live'}
+          onClick={() => setLocation('/events/live')}
         >
           Live
         </Button>
         <Button 
           variant={status === 'upcoming' ? 'default' : 'outline'}
           className={status === 'upcoming' ? 'bg-green-600 hover:bg-green-700' : ''}
-          onClick={() => window.location.href = '/events/upcoming'}
+          onClick={() => setLocation('/events/upcoming')}
         >
           Upcoming
         </Button>
         <Button 
           variant={status === 'finished' ? 'default' : 'outline'}
-          onClick={() => window.location.href = '/events/finished'}
+          onClick={() => setLocation('/events/finished')}
         >
           Finished
         </Button>
